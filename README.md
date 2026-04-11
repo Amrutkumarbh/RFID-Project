@@ -3,7 +3,6 @@
 ![Platform](https://img.shields.io/badge/Platform-ESP32-blue?style=flat-square)
 ![Sensor](https://img.shields.io/badge/Sensor-RFID%20%7C%20Fingerprint-green?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 
 A smart, dual-authentication exam hall entry system built on **ESP32** that combines **RFID card scanning** and **fingerprint verification** to ensure only registered students gain access — with automatic **attendance logging**.
 
